@@ -1,0 +1,41 @@
+{
+  "hands_per_move": 400000,
+  "moves_estimated": 940,
+  "total_simulated_hands": 376000000,
+  "hard_soft_cells": 240,
+  "hard_soft_matching": 239,
+  "different_cells": [
+    {
+      "hand": "soft 13",
+      "dealer": 5,
+      "learned": "Hit",
+      "published": "Double",
+      "exact_ev_gain": 0.00741
+    }
+  ],
+  "split_cells": 100,
+  "split_matching": 100,
+  "mean_abs_error_vs_exact": 0.0020040492924561478,
+  "max_abs_error_vs_exact": 0.009023683857907722,
+  "share_inside_95_percent_interval": 0.9420454545454545,
+  "exact_house_edge": 0.005703880122735924,
+  "rounds_per_character": 5000000,
+  "characters": {
+    "The Textbook": [
+      -0.0056033,
+      0.0010057645429618833
+    ],
+    "The Older Brother": [
+      -0.0669037,
+      0.0010205326994652264
+    ],
+    "The Copycat": [
+      -0.0572457,
+      0.0008564544607579237
+    ],
+    "The Scaredy Cat": [
+      -0.0611014,
+      0.000870572659184234
+    ]
+  }
+}
